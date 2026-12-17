@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Management - Login</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf2f8;
+            margin: 0;
+            padding: 50px;
+        }
+
+        .container {
+            width: 350px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #bbb;
+        }
+
+        h2 {
+            text-align: center;
+            color: #245477;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #245477;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #163c59;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        a {
+            color: #245477;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: gray;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Hospital Login</h2>
+
+    <form action="LoginServlet" method="post">
+
+        <label>Username</label>
+        <input type="text"
+               name="username"
+               placeholder="Enter Username"
+               required>
+
+        <label>Password</label>
+        <input type="password"
+               name="password"
+               placeholder="Enter Password"
+               required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p>
+        New Patient?
+        <a href="signup.html">Register Here</a>
+    </p>
+
+    <p>
+        <a href="signup.html">Create New Account</a>
+    </p>
+
+    <footer>
+        Hospital Management System<br>
+        Register Number: 30
+    </footer>
+
+</div>
+
+</body>
+</html>
